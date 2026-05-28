@@ -48,7 +48,7 @@
 
 - Основной файл проекта [final_project_firs_year.ipynb](https://github.com/MaksVikBra/SF_DSPR_FinalProject_FirsYear/blob/main/final_project_firs_year.ipynb)  
 
-- Сериализованная модель: [final_model.pkl]()  
+- Сериализованная модель: [final_model.pkl](https://github.com/MaksVikBra/SF_DSPR_FinalProject_FirsYear/blob/main//production_model/catboost_real_estate_model.cbm)
 
 - Сервер на *Flask*: [server.py](https://github.com/MaksVikBra/SF_DSPR_FinalProject_FirsYear/blob/main/server.py)  
 
