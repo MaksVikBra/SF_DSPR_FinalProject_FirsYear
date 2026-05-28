@@ -1,0 +1,58 @@
+{
+    "target_col": "price",
+    "features": [
+        "sqft",
+        "school_rating_mean",
+        "schools_count",
+        "age_house",
+        "lot_size_sqft",
+        "parking_spaces",
+        "school_distance_mean",
+        "private_pool",
+        "elementary_school",
+        "middle_school",
+        "high_school",
+        "has_remodeled",
+        "has_heating",
+        "has_cooling",
+        "has_garage",
+        "city",
+        "zipcode",
+        "state",
+        "property_group",
+        "sale_status",
+        "baths",
+        "beds",
+        "stories"
+    ],
+    "num_cols": [
+        "sqft",
+        "school_rating_mean",
+        "schools_count",
+        "age_house",
+        "lot_size_sqft",
+        "parking_spaces",
+        "school_distance_mean"
+    ],
+    "cat_cols": [
+        "city",
+        "zipcode",
+        "state",
+        "property_group",
+        "sale_status",
+        "baths",
+        "beds",
+        "stories"
+    ],
+    "binary_cols": [
+        "private_pool",
+        "elementary_school",
+        "middle_school",
+        "high_school",
+        "has_remodeled",
+        "has_heating",
+        "has_cooling",
+        "has_garage"
+    ],
+    "model_name": "CatBoostRegressor experiment=2 | Full features"
+}
